@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mojo Navbar & Hero</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #111;
+    }
+
+
+    .navbar {
+      background: #000;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 60px;
+      height: 70px;
+      flex-wrap: wrap;
+    }
+
+    .left-side {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      position: relative;
+      transition: 0.3s ease;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background-color: #1a1aff;
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-links a:hover {
+      color: #aaa;
+    }
+
+    .right-side {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .right-side a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .right-side a:hover {
+      color: #aaa;
+    }
+
+    .cart {
+      color: #fff;
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .cart1 {
+      background-color: #1a1aff;
+      display: flex;
+      align-items: center;
+      height: 70px;
+      border-left: 1px solid #3333ff;
+      border-right: 1px solid #3333ff;
+    }
+
+    .cart1 a {
+      color: #fff;
+      text-decoration: none;
+      padding: 0 25px;
+      font-weight: 500;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      
+    }
+
+    .cart1 a:hover {
+      background-color: #3333ff;
+    }
+
+   
+    .hero {
+      background-color: #000000;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px 10%;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h2 {
+      font-size: 20px;
+      color: #c1c1c1;
+      margin-bottom: 10px;
+    }
+
+    .hero-text h1 {
+      font-size: 40px;
+      margin: 15px 0;
+    }
+
+    .hero-text p {
+      font-size: 15px;
+      color: #bbb;
+      margin-bottom: 30px;
+    }
+
+    .hero-text .btn {
+   
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: 0.3s;
+       border: 2px solid #1a1aff;                   
+       padding: 10px 20px;
+       border-radius: 25px;
+      
+    }
+
+    .hero-text .btn:hover {
+      background-color: #3333ff;
+    }
+
+    .hero img {
+      width: 400px;
+      max-width: 100%;
+    }
+
+   
+    @media (max-width: 992px) {
+      .hero {
+        padding: 40px 5%;
+        gap: 20px;
+      }
+      .hero-text h1 {
+        font-size: 32px;
+      }
+      .hero-text h2 {
+        font-size: 18px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        
+        text-align: center;
+      }
+      .hero-text {
+        max-width: 100%;
+      }
+      .hero img {
+        width: 300px;
+      }
+    }
+    .nav2{
+         
+      background: #000000;
+      color: #9e9e9e;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 60px;
+      height: 70px;
+      flex-wrap: wrap;
+      text-decoration: none;
+      background-color: #fff;
+
+
+    }
+    .nav2 a {
+      color: #6e6e6e;
+      text-decoration: none;
+      font-weight: 500;
+      position: relative;
+      transition: 0.3s ease;
+      margin-left: 100px;
+      margin-right: 100px;
+    }
+    
+    .search {
+      margin-left: 10px;
+      cursor: pointer;
+      color: #6e6e6e;
+      height: 50px;
+    }
+    .fa {
+      margin-left: 50px;
+      cursor: pointer;
+    }
+
+    .hero-text {
+  max-width: 450px;
+}
+
+.hero-text h2 {
+  font-size: 20px;
+  color: #c1c1c1;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  margin: 15px 0;
+}
+
+.hero-text p {
+  font-size: 15px;
+  color: #bbb;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background-color: #000000;        
+  border: 2px solid #1a1aff;     
+  color: #000000;                
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+ 
+}
+
+.btn:hover {
+  background-color: #000000;    
+  color: #fff;                 
+}
+.products {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.products h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.products p {
+  color: #777;
+  margin-bottom: 40px;
+}
+
+.product-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.product {
+  background: #f7f7f7;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.product img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.product h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.product span {
+  display: block;
+  color: #999;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.price {
+  font-weight: 600;
+  color: #5b5cff;
+}
+
+footer .social-icons {
+  margin-top: 15px;
+}
+
+footer .social-icons a {
+  text-decoration: none;
+  color: #fff;
+  margin: 0 10px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+footer .social-icons a:hover {
+  color: #5b5cff;
+}
+
+
+
+
+footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    footer a {
+      color: #fff;
+      text-decoration: none;
+      text-align: left;
+
+    }
+
+    footer a:hover {
+      color: #5b5cff;
+    }
+
+    footer .social-icons {
+      margin-top: 15px;
+    }
+
+    footer .social-icons a {
+      text-decoration: none;
+      color: #fff;
+      margin: 0 10px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    footer .social-icons a:hover {
+      color: #5b5cff;
+    }
+
+
+
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero img {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .navbar {
+    flex-direction: column;
+  }
+
+  .products .product {
+    width: 80%;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .products h2 {
+    font-size: 22px;
+  }
+}
+    
+.fleft{
+    margin: left;
+}
+ footer {
+    background-color: #000;
+    color: #fff;
+    font-size: 12px;
+    padding: 12px 20px;
+    font-family: Arial, sans-serif;
+  }
+
+  .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .footer-container div {
+    display: flex;
+    align-items: center;
+  }
+
+  .left p {
+    letter-spacing: 1.5px;
+  }
+
+  .center a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+    transition: color 0.3s ease;
+  }
+
+  .center a:hover {
+    color: #5555ff;
+  }
+
+  .right a {
+    color: #fff;
+    text-decoration: underline;
+    font-weight: 600;
+    font-size: 12px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+
+  .right a:hover {
+    color: #5555ff;
+  }
+
+
+  @media (max-width: 600px) {
+    
+    }
+    .footer-container div {
+      justify-content: center;
+    }
+
+    h2 {
+    font-weight: 700;
+    font-size: 28px;
+    margin-bottom: 5px;
+  }
+
+  p.desc {
+    color: #777;
+    margin-bottom: 40px;
+    font-size: 14px;
+  }
+
+  .carousel-container {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .carousel {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+  }
+
+  .product {
+    min-width: 250px;
+    background: #f7f7f7;
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+    height: 300px;
+  }
+
+  .product img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+
+  .product h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+  }
+
+  .product span {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .price  {
+    font-weight: 700;
+    color: #1a1aff;
+    font-size: 18px;
+  }
+
+
+  .nav-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #1a1aff;
+    color: white;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    font-weight: bold;
+    font-size: 22px;
+    user-select: none;
+  }
+
+  .nav-arrow.left {
+    left: 5px;
+  }
+
+  .nav-arrow.right {
+    right: 5px;
+  }
+
+
+  @media (max-width: 768px) {
+    .carousel {
+      gap: 20px;
+      padding: 0 20px;
+    }
+
+    .product {
+      min-width: 200px;
+    }
+
+    h2 {
+      font-size: 24px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .carousel {
+      gap: 15px;
+      padding: 0 10px;
+    }
+
+    .product {
+      min-width: 150px;
+      padding: 15px;
+    }
+
+    h2 {
+      font-size: 20px;
+    }
+
+    
+  }
+  .line p{
+margin-top: 50px;
+  }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="left-side">
+      <div class="logo">mojo</div>
+      <div class="nav-links">
+        <a href="#">Articles</a>
+        <a href="#">Shop</a>
+        <a href="#">Magazine</a>
+        <a href="#">Help</a>
+      </div>
+    </div>
+
+    <div class="right-side">
+      <a href="#">John Doe</a>
+      <div class="cart">Cart (1)</div>
+      <div class="cart1">
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav2">
+        <a href="#">POPULOR</a>
+        <a href="#">MOSTVIEWED</a>
+        <a href="#">NEWEST</a>
+        <a href="#">RENDOM</a>
+         <i class="fa fa-search"></i>
+      </div>
+
+  <section class="hero">
+     <img src="https://ozgo.co.uk/wp-content/uploads/2020/12/nike-men-shoes-on-a-black-background.jpg" alt="Nike Shoe">
+    <div class="hero-text">
+      <h2>Hiroshi Fujiwara’s</h2>
+      <h1>x Nike</h1>
+      <p>Following initial images released last week, we bring you Hiroshi Fujiwara's collaboration with Nike.</p>
+      <button class="btn">WATCH THE VIDEO</button>
+    </div>
+   
+  </section>
+
+
+  <section class="products">
+  <h2>Other Great Shoes</h2>
+<p class="desc">Each shoe is based off a similar aesthetic as well as being tailored to your general taste.</p>
+
+<div class="carousel-container">
+  <div class="nav-arrow left">&#8592;</div>
+  <div class="carousel">
+    <div class="product">
+      <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRM0H4rwdSDCjX3mZOJP7uYHhbaOKeJxeV1POEt7v_wVIcqXCYlmRHix7h1mEaop8gvfeQl1wy3oDyrNVWPmXpr6fcECocxrx2mea3xCkpjjubwcZak0tPopas" alt="Nike Roshe Gold" />
+      <h3>Nike Roshe Gold</h3>
+      <span>24 Left in Stock</span>
+      <p class="price">$120</p>
+    </div>
+
+    <div class="product">
+      <img src="https://sneakernews.com/wp-content/uploads/2014/04/nike-roshe-run-france-3.jpg" alt="Nike Roshe France" />
+      <h3>Nike Roshe France</h3>
+      <span>10 Left in Stock</span>
+      <p class="price">$95</p>
+    </div>
+
+    <div class="product">
+      <img src="https://cms-cdn.thesolesupplier.co.uk/2017/09/Nike-Flyknit-Racer-Multicolor_w900.png" alt="Nike Flyknit Racer" />
+      <h3>Nike Flyknit Racer</h3>
+      <span>48 Left in Stock</span>
+      <p class="price">$85</p>
+    </div>
+  </div>
+  <div class="nav-arrow right">&#8594;</div>
+</div>
+<div class="line"><p>Wont to change your performences</p></div>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div class="left">
+      <p>© All Rights Reserved 2018</p>
+    </div>
+    <div class="center">
+      <a href="#" aria-label="Facebook" class="fa fa-facebook"></a>
+      <a href="#" aria-label="Twitter" class="fa fa-twitter"></a>
+      <a href="#" aria-label="Pinterest" class="fa fa-pinterest"></a>
+      <a href="#" aria-label="Instagram" class="fa fa-instagram"></a>
+    </div>
+    <div class="right">
+      <a href="#">Help / Customer Service</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
